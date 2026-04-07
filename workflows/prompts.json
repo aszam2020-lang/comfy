@@ -1,0 +1,258 @@
+{
+  "brand": "AZZOY",
+  "brand_style": "Luxury menswear, Cairo, Egypt. Loro Piana / Brunello Cucinelli aesthetic. Hard natural light, warm tones only, deep shadows, raw natural backgrounds.",
+
+  "flat_lays": [
+    {
+      "id": "flat-01-cream",
+      "piece": "01 Brushed Cotton Trousers",
+      "color": "Cream",
+      "filename_prefix": "AZZOY/flat-lay/01-trousers-cream",
+      "prompt": "Overhead flat lay photograph of luxury heavyweight brushed cotton trousers in warm cream off-white color on a raw limestone surface. Single forward pleat, side adjusters at waist with no belt loops, elasticated back waist panel, tapered ankle, no cuffs. Heavyweight brushed cotton with visible soft texture and individual fibers. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No logos, no branding, no props. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    },
+    {
+      "id": "flat-01-stone",
+      "piece": "01 Brushed Cotton Trousers",
+      "color": "Stone",
+      "filename_prefix": "AZZOY/flat-lay/01-trousers-stone",
+      "prompt": "Overhead flat lay photograph of luxury heavyweight brushed cotton trousers in warm sand camel stone color on a raw limestone surface. Single forward pleat, side adjusters at waist with no belt loops, elasticated back waist panel, tapered ankle, no cuffs. Heavyweight brushed cotton with visible soft texture and individual fibers. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No logos, no branding, no props. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    },
+    {
+      "id": "flat-01-nile",
+      "piece": "01 Brushed Cotton Trousers",
+      "color": "Nile",
+      "filename_prefix": "AZZOY/flat-lay/01-trousers-nile",
+      "prompt": "Overhead flat lay photograph of luxury heavyweight brushed cotton trousers in deep warm olive green color on a raw limestone surface. Single forward pleat, side adjusters at waist with no belt loops, elasticated back waist panel, tapered ankle, no cuffs. Heavyweight brushed cotton with visible soft texture and individual fibers. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No logos, no branding, no props. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    },
+    {
+      "id": "flat-02-parch",
+      "piece": "02 Band-Collar Shirt",
+      "color": "Parch",
+      "filename_prefix": "AZZOY/flat-lay/02-shirt-parch",
+      "prompt": "Overhead flat lay photograph of a luxury band-collar shirt in lightest warm white color on a raw linen surface. 2.5cm band at neck with no spread collar, mother-of-pearl buttons visible catching light, slightly longer back hem. Fine cotton poplin, crisp fabric with subtle sheen. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No logos, no branding, no props. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    },
+    {
+      "id": "flat-02-night",
+      "piece": "02 Band-Collar Shirt",
+      "color": "Night",
+      "filename_prefix": "AZZOY/flat-lay/02-shirt-night",
+      "prompt": "Overhead flat lay photograph of a luxury band-collar shirt in near-black dark color on a raw linen surface. 2.5cm band at neck with no spread collar, mother-of-pearl buttons visible catching light, slightly longer back hem. Fine cotton poplin, crisp fabric with subtle sheen. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No logos, no branding, no props. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    },
+    {
+      "id": "flat-03-stone",
+      "piece": "03 Fine-Knit Polo (long-sleeve)",
+      "color": "Stone",
+      "filename_prefix": "AZZOY/flat-lay/03-knit-polo-ls-stone",
+      "prompt": "Overhead flat lay photograph of a luxury long-sleeve fine-knit polo shirt in warm sand camel stone color on a raw limestone surface. Three-button placket, ribbed cuffs, fine gauge knit texture clearly visible, no chest logo or branding. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No props, no background distractions. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    },
+    {
+      "id": "flat-03-cream",
+      "piece": "03 Fine-Knit Polo (long-sleeve)",
+      "color": "Cream",
+      "filename_prefix": "AZZOY/flat-lay/03-knit-polo-ls-cream",
+      "prompt": "Overhead flat lay photograph of a luxury long-sleeve fine-knit polo shirt in warm cream off-white color on a raw limestone surface. Three-button placket, ribbed cuffs, fine gauge knit texture clearly visible, no chest logo or branding. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No props, no background distractions. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    },
+    {
+      "id": "flat-03-navy",
+      "piece": "03 Fine-Knit Polo (long-sleeve)",
+      "color": "Navy",
+      "filename_prefix": "AZZOY/flat-lay/03-knit-polo-ls-navy",
+      "prompt": "Overhead flat lay photograph of a luxury long-sleeve fine-knit polo shirt in deep warm navy blue color on a raw limestone surface. Three-button placket, ribbed cuffs, fine gauge knit texture clearly visible, no chest logo or branding. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No props, no background distractions. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    },
+    {
+      "id": "flat-04-stone",
+      "piece": "04 Cotton-Cashmere Half-Zip",
+      "color": "Stone",
+      "filename_prefix": "AZZOY/flat-lay/04-half-zip-stone",
+      "prompt": "Overhead flat lay photograph of a luxury cotton-cashmere half-zip sweater in warm sand camel stone color on a raw limestone surface. Ribbed high collar that stands when zipped, matte brass zipper visible (not chrome), ribbed cuffs, substantial 280gsm knit texture. No branding, no logos. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No props. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    },
+    {
+      "id": "flat-04-navy",
+      "piece": "04 Cotton-Cashmere Half-Zip",
+      "color": "Navy",
+      "filename_prefix": "AZZOY/flat-lay/04-half-zip-navy",
+      "prompt": "Overhead flat lay photograph of a luxury cotton-cashmere half-zip sweater in deep warm navy blue color on a raw limestone surface. Ribbed high collar that stands when zipped, matte brass zipper visible (not chrome), ribbed cuffs, substantial 280gsm knit texture. No branding, no logos. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No props. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    },
+    {
+      "id": "flat-04-nile",
+      "piece": "04 Cotton-Cashmere Half-Zip",
+      "color": "Nile",
+      "filename_prefix": "AZZOY/flat-lay/04-half-zip-nile",
+      "prompt": "Overhead flat lay photograph of a luxury cotton-cashmere half-zip sweater in deep warm olive green color on a raw limestone surface. Ribbed high collar that stands when zipped, matte brass zipper visible (not chrome), ribbed cuffs, substantial 280gsm knit texture. No branding, no logos. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No props. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    },
+    {
+      "id": "flat-05-cream",
+      "piece": "05 Cashmere-Blend Crewneck",
+      "color": "Cream",
+      "filename_prefix": "AZZOY/flat-lay/05-crewneck-cream",
+      "prompt": "Overhead flat lay photograph of a luxury cashmere-blend crewneck sweater in warm cream off-white color on a raw linen surface. Minimal ribbing at cuffs and hem only, 7-gauge knit with visible individual stitch texture, no logos or branding. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No props, no background distractions. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    },
+    {
+      "id": "flat-05-ash",
+      "piece": "05 Cashmere-Blend Crewneck",
+      "color": "Ash",
+      "filename_prefix": "AZZOY/flat-lay/05-crewneck-ash",
+      "prompt": "Overhead flat lay photograph of a luxury cashmere-blend crewneck sweater in warm charcoal ash color on a raw linen surface. Minimal ribbing at cuffs and hem only, 7-gauge knit with visible individual stitch texture, no logos or branding. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No props, no background distractions. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    },
+    {
+      "id": "flat-05-nile",
+      "piece": "05 Cashmere-Blend Crewneck",
+      "color": "Nile",
+      "filename_prefix": "AZZOY/flat-lay/05-crewneck-nile",
+      "prompt": "Overhead flat lay photograph of a luxury cashmere-blend crewneck sweater in deep warm olive green color on a raw linen surface. Minimal ribbing at cuffs and hem only, 7-gauge knit with visible individual stitch texture, no logos or branding. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No props, no background distractions. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    },
+    {
+      "id": "flat-06-ash",
+      "piece": "06 Drawstring Wool Trousers",
+      "color": "Ash",
+      "filename_prefix": "AZZOY/flat-lay/06-wool-trousers-ash",
+      "prompt": "Overhead flat lay photograph of luxury drawstring wool trousers in warm charcoal ash color on a raw limestone surface. Concealed drawstring waist with front that looks like a traditional waistband, single forward pleat, relaxed tapered leg, slash pockets. Tropical wool fabric with soft drape and subtle texture. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No logos, no branding, no props. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    },
+    {
+      "id": "flat-06-navy",
+      "piece": "06 Drawstring Wool Trousers",
+      "color": "Navy",
+      "filename_prefix": "AZZOY/flat-lay/06-wool-trousers-navy",
+      "prompt": "Overhead flat lay photograph of luxury drawstring wool trousers in deep warm navy blue color on a raw limestone surface. Concealed drawstring waist with front that looks like a traditional waistband, single forward pleat, relaxed tapered leg, slash pockets. Tropical wool fabric with soft drape and subtle texture. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No logos, no branding, no props. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    },
+    {
+      "id": "flat-06-night",
+      "piece": "06 Drawstring Wool Trousers",
+      "color": "Night",
+      "filename_prefix": "AZZOY/flat-lay/06-wool-trousers-night",
+      "prompt": "Overhead flat lay photograph of luxury drawstring wool trousers in near-black dark color on a raw limestone surface. Concealed drawstring waist with front that looks like a traditional waistband, single forward pleat, relaxed tapered leg, slash pockets. Tropical wool fabric with soft drape and subtle texture. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No logos, no branding, no props. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    },
+    {
+      "id": "flat-07-night",
+      "piece": "07 Cotton T-Shirt",
+      "color": "Night",
+      "filename_prefix": "AZZOY/flat-lay/07-tshirt-night",
+      "prompt": "Overhead flat lay photograph of a luxury heavyweight cotton crewneck T-shirt in near-black dark color on a raw linen surface. No graphics, no branding, clean finished hem. Substantial 220gsm Egyptian cotton jersey with visible knit texture. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No props, no background distractions. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    },
+    {
+      "id": "flat-07-parch",
+      "piece": "07 Cotton T-Shirt",
+      "color": "Parch",
+      "filename_prefix": "AZZOY/flat-lay/07-tshirt-parch",
+      "prompt": "Overhead flat lay photograph of a luxury heavyweight cotton crewneck T-shirt in lightest warm white color on a raw linen surface. No graphics, no branding, clean finished hem. Substantial 220gsm Egyptian cotton jersey with visible knit texture. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No props, no background distractions. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    },
+    {
+      "id": "flat-07-stone",
+      "piece": "07 Cotton T-Shirt",
+      "color": "Stone",
+      "filename_prefix": "AZZOY/flat-lay/07-tshirt-stone",
+      "prompt": "Overhead flat lay photograph of a luxury heavyweight cotton crewneck T-shirt in warm sand camel stone color on a raw linen surface. No graphics, no branding, clean finished hem. Substantial 220gsm Egyptian cotton jersey with visible knit texture. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No props, no background distractions. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    },
+    {
+      "id": "flat-08-cream",
+      "piece": "08 Short-Sleeve Knit Polo",
+      "color": "Cream",
+      "filename_prefix": "AZZOY/flat-lay/08-knit-polo-ss-cream",
+      "prompt": "Overhead flat lay photograph of a luxury short-sleeve knit polo shirt in warm cream off-white color on a raw limestone surface. Textured cotton knit (not pique), two-button placket, ribbed collar that lies flat, sleeves ending mid-bicep length. No logos, no branding. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No props, no background distractions. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    },
+    {
+      "id": "flat-08-stone",
+      "piece": "08 Short-Sleeve Knit Polo",
+      "color": "Stone",
+      "filename_prefix": "AZZOY/flat-lay/08-knit-polo-ss-stone",
+      "prompt": "Overhead flat lay photograph of a luxury short-sleeve knit polo shirt in warm sand camel stone color on a raw limestone surface. Textured cotton knit (not pique), two-button placket, ribbed collar that lies flat, sleeves ending mid-bicep length. No logos, no branding. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No props, no background distractions. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    },
+    {
+      "id": "flat-08-navy",
+      "piece": "08 Short-Sleeve Knit Polo",
+      "color": "Navy",
+      "filename_prefix": "AZZOY/flat-lay/08-knit-polo-ss-navy",
+      "prompt": "Overhead flat lay photograph of a luxury short-sleeve knit polo shirt in deep warm navy blue color on a raw limestone surface. Textured cotton knit (not pique), two-button placket, ribbed collar that lies flat, sleeves ending mid-bicep length. No logos, no branding. Hard directional sunlight from the upper left casting deep dramatic shadows. Warm golden tones throughout, never blue or cold. No props, no background distractions. Photorealistic, shot on Hasselblad medium format camera. 4:5 aspect ratio."
+    }
+  ],
+
+  "lookbook": [
+    {
+      "id": "look-01-introduction",
+      "title": "The Introduction",
+      "season": "October Day, 28C",
+      "filename_prefix": "AZZOY/lookbook/01-introduction",
+      "prompt": "Fashion lookbook photograph of a male model, Egyptian, early 30s, medium build, short dark hair, clean-shaven, warm natural skin tone. Full body shot, 85mm lens, shallow depth of field, golden hour warm directional sunlight. Wearing a warm cream off-white short-sleeve knit polo shirt with textured cotton knit and two-button placket, paired with warm sand camel stone brushed cotton trousers with single forward pleat and side adjusters. No belt, no logos, no branding on any garment. Standing relaxed in a sunlit limestone courtyard with green tropical plants softly blurred in background. Hard natural light from one direction with deep shadows. Warm tones throughout, never blue or cold. Photorealistic editorial fashion photography, luxury menswear campaign. Shot on Hasselblad medium format camera."
+    },
+    {
+      "id": "look-02-opening-night",
+      "title": "Opening Night",
+      "season": "October Evening, 22C",
+      "filename_prefix": "AZZOY/lookbook/02-opening-night",
+      "prompt": "Fashion lookbook photograph of a male model, Egyptian, early 30s, medium build, short dark hair, clean-shaven, warm natural skin tone. Three-quarter body shot, 85mm lens, shallow depth of field, warm evening light. Wearing a deep warm navy blue long-sleeve fine-knit polo with three-button placket and ribbed cuffs, paired with warm cream off-white brushed cotton trousers with single forward pleat and side adjusters. No belt, no logos, no branding on any garment. Standing at a warm-lit Cairo restaurant entrance, amber interior light spilling out through the doorway. Hard natural light from one direction with deep shadows. Warm tones throughout, never blue or cold. Photorealistic editorial fashion photography, luxury menswear campaign. Shot on Hasselblad medium format camera."
+    },
+    {
+      "id": "look-03-zamalek-saturday",
+      "title": "Zamalek Saturday",
+      "season": "November Weekend, 24C",
+      "filename_prefix": "AZZOY/lookbook/03-zamalek-saturday",
+      "prompt": "Fashion lookbook photograph of a male model, Egyptian, early 30s, medium build, short dark hair, clean-shaven, warm natural skin tone. Full body shot, 85mm lens, shallow depth of field, warm dappled sunlight through trees. Wearing a warm sand camel stone cotton-cashmere half-zip sweater zipped halfway over a near-black dark cotton T-shirt visible at neck, paired with warm cream off-white brushed cotton trousers with single forward pleat. Matte brass zipper on the half-zip. No logos, no branding on any garment. Walking casually along a tree-lined Zamalek street with dappled sunlight, old Cairo apartment facades with warm plaster walls in background. Hard natural light from one direction with deep shadows. Warm tones throughout, never blue or cold. Photorealistic editorial fashion photography, luxury menswear campaign. Shot on Hasselblad medium format camera."
+    },
+    {
+      "id": "look-04-winter-dinner",
+      "title": "Winter Dinner",
+      "season": "December Evening, 15C",
+      "filename_prefix": "AZZOY/lookbook/04-winter-dinner",
+      "prompt": "Fashion lookbook photograph of a male model, Egyptian, early 30s, medium build, short dark hair, clean-shaven, warm natural skin tone. Three-quarter body shot, 85mm lens, shallow depth of field, warm candlelight and amber evening light. Wearing a warm charcoal ash cashmere-blend crewneck sweater with 7-gauge visible knit texture layered over a lightest warm white band-collar shirt with the 2.5cm band collar visible at neck, paired with deep warm navy blue drawstring wool trousers with single forward pleat. No logos, no branding on any garment. Seated at a candlelit outdoor terrace with warm amber light, dark evening sky above. Hard directional warm light with deep shadows. Warm tones throughout, never blue or cold. Photorealistic editorial fashion photography, luxury menswear campaign. Shot on Hasselblad medium format camera."
+    },
+    {
+      "id": "look-05-new-cairo-meeting",
+      "title": "New Cairo Meeting",
+      "season": "January Day, 18C",
+      "filename_prefix": "AZZOY/lookbook/05-new-cairo-meeting",
+      "prompt": "Fashion lookbook photograph of a male model, Egyptian, early 30s, medium build, short dark hair, clean-shaven, warm natural skin tone. Full body shot, 85mm lens, shallow depth of field, warm natural window light. Wearing a warm sand camel stone cotton-cashmere half-zip sweater over a lightest warm white band-collar shirt with the 2.5cm band collar visible above the zip neckline, paired with warm charcoal ash drawstring wool trousers with single forward pleat. Matte brass zipper. No logos, no branding on any garment. Standing in a modern minimalist office lobby with warm stone floor and natural window light streaming in. Hard natural light from one direction with deep shadows. Warm tones throughout, never blue or cold. Photorealistic editorial fashion photography, luxury menswear campaign. Shot on Hasselblad medium format camera."
+    },
+    {
+      "id": "look-06-nile-side",
+      "title": "Nile-side",
+      "season": "February Evening, 14C",
+      "filename_prefix": "AZZOY/lookbook/06-nile-side",
+      "prompt": "Fashion lookbook photograph of a male model, Egyptian, early 30s, medium build, short dark hair, clean-shaven, warm natural skin tone. Full body shot, 85mm lens, shallow depth of field, warm amber dusk light. Wearing a deep warm navy blue cotton-cashmere half-zip sweater layered over a warm cream off-white cashmere-blend crewneck sweater with cream visible at hem and collar, paired with warm charcoal ash drawstring wool trousers with single forward pleat. Matte brass zipper. No logos, no branding on any garment. Standing at the Nile riverside at dusk, warm amber sky, Cairo skyline softly blurred in background. Hard directional warm light with deep shadows. Warm tones throughout, never blue or cold. Photorealistic editorial fashion photography, luxury menswear campaign. Shot on Hasselblad medium format camera."
+    }
+  ],
+
+  "details": [
+    {
+      "id": "detail-01-zipper",
+      "subject": "Matte brass zipper on half-zip",
+      "filename_prefix": "AZZOY/detail/01-brass-zipper",
+      "prompt": "Extreme macro photograph of a matte brass zipper on a luxury warm sand camel stone cotton-cashmere half-zip sweater. Close-up detail showing the brass zipper teeth and pull tab with matte finish, surrounded by substantial knit texture of the sweater fabric. Hard directional natural light from upper left, deep shadows. Warm golden tones throughout, never blue or cold. Razor-sharp focus on the zipper mechanism and surrounding knit. Photorealistic, shot on macro lens, medium format camera quality. 1:1 square format."
+    },
+    {
+      "id": "detail-02-buttons",
+      "subject": "Mother-of-pearl buttons on band-collar shirt",
+      "filename_prefix": "AZZOY/detail/02-pearl-buttons",
+      "prompt": "Extreme macro photograph of mother-of-pearl buttons on a luxury lightest warm white band-collar shirt. Close-up showing the iridescent shell surface of the buttons catching warm natural light, fine cotton poplin fabric surrounding the buttonholes with crisp stitching. Hard directional natural light from upper left, deep shadows. Warm golden tones throughout, never blue or cold. Razor-sharp focus on button surface texture and shell iridescence. Photorealistic, shot on macro lens, medium format camera quality. 1:1 square format."
+    },
+    {
+      "id": "detail-03-brushed-cotton",
+      "subject": "Brushed cotton fabric surface",
+      "filename_prefix": "AZZOY/detail/03-brushed-cotton",
+      "prompt": "Extreme close-up macro photograph of heavyweight brushed cotton fabric surface showing individual fibers and the brushed texture of the weave. Warm cream off-white color. The soft nap of the brushed cotton visible at fiber level, showing the quality and weight of the fabric. Hard directional natural light from upper left, deep shadows across the textile surface. Warm golden tones throughout, never blue or cold. Razor-sharp focus on individual fiber strands. Photorealistic, shot on macro lens, medium format camera quality. 1:1 square format."
+    },
+    {
+      "id": "detail-04-drawstring",
+      "subject": "Drawstring waist construction",
+      "filename_prefix": "AZZOY/detail/04-drawstring-waist",
+      "prompt": "Extreme macro photograph of the drawstring waist construction on luxury warm charcoal ash tropical wool trousers. Close-up showing the woven cord emerging from the concealed waistband, with the front of the waistband looking like a traditional trouser waistband. Tropical wool fabric texture visible with soft drape. Hard directional natural light from upper left, deep shadows. Warm golden tones throughout, never blue or cold. Razor-sharp focus on the cord and waistband construction detail. Photorealistic, shot on macro lens, medium format camera quality. 1:1 square format."
+    },
+    {
+      "id": "detail-05-side-adjuster",
+      "subject": "Side adjuster buckles on trousers",
+      "filename_prefix": "AZZOY/detail/05-side-adjusters",
+      "prompt": "Extreme macro photograph of side adjuster buckles on luxury warm cream off-white heavyweight brushed cotton trousers. Close-up showing the small metal buckle and adjustment strap at the waist, with no belt loops visible anywhere on the waistband. Brushed cotton fabric texture surrounding the metal hardware. Hard directional natural light from upper left, deep shadows. Warm golden tones throughout, never blue or cold. Razor-sharp focus on the metal adjuster mechanism and fabric interface. Photorealistic, shot on macro lens, medium format camera quality. 1:1 square format."
+    },
+    {
+      "id": "detail-06-cashmere-knit",
+      "subject": "7-gauge cashmere knit texture",
+      "filename_prefix": "AZZOY/detail/06-cashmere-knit",
+      "prompt": "Extreme macro photograph of 7-gauge cashmere-blend knit texture on a luxury warm cream off-white crewneck sweater. Close-up showing individual visible stitches of the chunky gauge knit, the softness and loft of the cashmere-blend yarn. Each stitch clearly defined. Hard directional natural light from upper left, deep shadows between the stitches. Warm golden tones throughout, never blue or cold. Razor-sharp focus on the knit structure and yarn fibers. Photorealistic, shot on macro lens, medium format camera quality. 1:1 square format."
+    },
+    {
+      "id": "detail-07-brand-label",
+      "subject": "Woven brand label",
+      "filename_prefix": "AZZOY/detail/07-brand-label",
+      "prompt": "Extreme macro photograph of a small woven brand label sewn at the centre-back neck of a garment. The label has a warm cream off-white ground with the word AZZOY woven in warm sand camel thread, and the word CAIRO woven below in the same warm sand camel thread. Simple elegant typography. The label is sewn neatly into the neckline seam. Surrounding fabric visible. Hard directional natural light from upper left, deep shadows. Warm golden tones throughout, never blue or cold. Razor-sharp focus on the woven text and label construction. Photorealistic, shot on macro lens, medium format camera quality. 1:1 square format."
+    }
+  ]
+}
